@@ -1,0 +1,124 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore, search and compare countries around the world.">
+    <title>World Explorer</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">🌍 World Explorer</a>
+
+            <nav class="nav-links">
+                <button id="navFavorites" class="nav-btn">❤️ Favorites</button>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main-container">
+
+        <section class="hero-section">
+            <h1>Explore The World</h1>
+            <p>Discover countries, explore their details and compare your favourite destinations.</p>
+        </section>
+
+        <section class="controls-section">
+
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Search country by name...">
+            </div>
+
+            <div class="filter-box">
+                <select id="regionFilter">
+                    <option value="">All Regions</option>
+                    <option value="Africa">Africa</option>
+                    <option value="Americas">Americas</option>
+                    <option value="Asia">Asia</option>
+                    <option value="Europe">Europe</option>
+                    <option value="Oceania">Oceania</option>
+                </select>
+
+                <select id="sortFilter">
+                    <option value="">Sort By</option>
+                    <option value="population">Population</option>
+                    <option value="area">Area</option>
+                </select>
+            </div>
+
+            <div class="action-buttons">
+                <button id="refreshBtn">🔄 Refresh</button>
+                <button id="showAllBtn">🌍 Show All</button>
+                <button id="showFavoritesBtn">❤️ Favorites</button>
+            </div>
+
+        </section>
+
+       
+        <div class="explore-layout">
+
+            <section class="country-list">
+
+                <div id="statusMessage" class="status-message">
+                    Loading countries...
+                </div>
+
+                <section id="countryContainer" class="country-container"></section>
+
+                
+
+            </section>
+
+            <aside id="countryDetails" class="details-panel" hidden>
+
+                <div class="details-topline">
+                    <h2>Country Overview</h2>
+                    <button id="closeDetailsBtn" class="close-details-btn">✕</button>
+                </div>
+
+                <div id="detailsContent" class="details-content"></div>
+
+            </aside>
+
+        </div>
+
+        
+        <section class="compare-section">
+
+            <div class="section-heading">
+                <h2>Compare Countries</h2>
+                <p>Select two favourite countries to compare them.</p>
+            </div>
+
+            <div class="compare-controls">
+                <select id="compareCountry1">
+                    <option value="">Select a country</option>
+                </select>
+
+                <select id="compareCountry2">
+                    <option value="">Select a country</option>
+                </select>
+
+                <button id="compareBtn">Compare Now</button>
+            </div>
+
+            <div id="compareResult" class="compare-result"></div>
+
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>© 2026 World Explorer.</p>
+    </footer>
+
+    <script src="script/index.js"></script>
+
+</body>
+</html>
